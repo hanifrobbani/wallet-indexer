@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.ts",
   "type": "module",
-"scripts": {
+  "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "tsx src/index.ts",
     "build": "tsc",
@@ -14,12 +14,14 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@inquirer/prompts": "^8.8.1",
     "alchemy-sdk": "^3.6.5",
     "dotenv": "^17.2.3",
     "json2csv": "^5.0.7",
     "p-limit": "^7.2.0"
   },
   "devDependencies": {
+    "@types/json2csv": "^5.0.7",
     "@types/node": "^25.0.7",
     "ts-node": "^10.9.2",
     "tsx": "^4.21.0",
